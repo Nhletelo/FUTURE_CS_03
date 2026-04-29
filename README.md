@@ -1,18 +1,13 @@
----
-
 # 🔐 API Security Risk Analysis
 
 **Cyber Security Task 3 – Future Interns (2026)**
 
----
 
 ## 📌 Overview
 
 This project presents a **read-only API Security Risk Analysis** conducted on a public test API.
 
 The goal of this assessment was to identify common API security weaknesses, evaluate potential risks, and provide practical remediation recommendations — similar to how real-world security consultants assess SaaS platforms.
-
----
 
 ## 🎯 Objectives
 
@@ -22,7 +17,6 @@ The goal of this assessment was to identify common API security weaknesses, eval
 * Explain risks in simple business terms
 * Recommend security improvements
 
----
 
 ## 🌐 API Tested
 
@@ -31,14 +25,11 @@ The goal of this assessment was to identify common API security weaknesses, eval
 
 This API is publicly available and designed for testing and learning purposes.
 
----
 
 ## 🛠 Tools Used
 
 * Postman – API request testing
 * Browser Developer Tools – Inspecting headers and responses
-
----
 
 ## 🧪 Methodology
 
@@ -58,7 +49,6 @@ The following approach was used during testing:
 ⚠️ **Note:**
 All testing was **read-only** and performed within ethical guidelines. No exploitation or harmful actions were conducted.
 
----
 
 ## ⚠️ Key Findings
 
@@ -76,7 +66,6 @@ All testing was **read-only** and performed within ethical guidelines. No exploi
 
 * Weak input validation
 
----
 
 ## Risk Summary
 
@@ -88,7 +77,6 @@ All testing was **read-only** and performed within ethical guidelines. No exploi
 | No Rate Limiting        | Medium   | API abuse / DoS risk    |
 | Weak Input Validation   | Low      | Data integrity issues   |
 
----
 
 ##  Business Impact
 
@@ -100,7 +88,6 @@ If these vulnerabilities existed in a real SaaS application, they could lead to:
 * Reputational damage
 * Legal and compliance risks (e.g., POPIA, GDPR)
 
----
 
 ## 🛡️ Recommendations
 
@@ -113,7 +100,6 @@ To improve API security:
 * Validate and sanitize all inputs
 * Monitor API activity with logging tools
 
----
 
 ## Screenshots
 
@@ -125,7 +111,6 @@ Screenshots included in this repository demonstrate:
 * Authorization issues
 * Input validation testing
 
----
 
 ## References
 
@@ -133,17 +118,15 @@ Screenshots included in this repository demonstrate:
 * API Security Checklist
 * JSONPlaceholder Documentation
 
----
 
 ## 👨‍💻 Author
 
 **[Nhletelo Shibambu]**
 Cyber Security Enthusiast
 
----
 
 ## 🚀 Acknowledgement
 
 This project was completed as part of the **Future Interns Cyber Security Program (2026)**.
 
----
+
